@@ -1,0 +1,3 @@
+day,ticket_price,leg,kickoff_utc,country,league,home,away,pick,price,probability,recorded_utc
+2026-12-01,1.5,1,2026-12-01T18:00:00Z,Romania,Cupa României,FCSB,Csikszereda,Corners Over Under: Under 12.5,1.23,83,2026-11-30T01:10:01Z
+2026-12-01,1.5,2,2026-12-01T20:00:00Z,Spain,Copa del Rey,FC Cartagena,Elche,Goals Over/Under: Under 4.5,1.22,83,2026-11-30T01:10:01Z
