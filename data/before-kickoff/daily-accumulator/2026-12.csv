@@ -3,3 +3,5 @@ day,ticket_price,leg,kickoff_utc,country,league,home,away,pick,price,probability
 2026-12-01,1.5,2,2026-12-01T20:00:00Z,Spain,Copa del Rey,FC Cartagena,Elche,Goals Over/Under: Under 4.5,1.22,83,2026-11-30T01:10:01Z
 2026-12-02,1.5,1,2026-12-02T19:45:00Z,Scotland,Premiership,Falkirk,Motherwell,Goals Over/Under: Over 1.5,1.2,83,2026-12-01T01:10:01Z
 2026-12-02,1.5,2,2026-12-02T23:00:00Z,Argentina,Copa Argentina,Boca Juniors,Platense,Total - Home: Under 2.5,1.25,81,2026-12-01T01:10:01Z
+2026-12-03,1.5,1,2026-12-03T23:00:00Z,Uruguay,Primera División - Apertura,Liverpool Montevideo,Peñarol Montevideo,Goals Over/Under: Under 3.5,1.22,83,2026-12-02T01:10:01Z
+2026-12-03,1.5,2,2026-12-03T14:45:00Z,Saudi-Arabia,Pro League,Al Taawoun FC,Abha,Total - Home: Under 2.5,1.23,83,2026-12-02T01:10:01Z
