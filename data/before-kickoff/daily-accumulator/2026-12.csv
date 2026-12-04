@@ -7,3 +7,5 @@ day,ticket_price,leg,kickoff_utc,country,league,home,away,pick,price,probability
 2026-12-03,1.5,2,2026-12-03T14:45:00Z,Saudi-Arabia,Pro League,Al Taawoun FC,Abha,Total - Home: Under 2.5,1.23,83,2026-12-02T01:10:01Z
 2026-12-04,1.6,1,2026-12-04T19:30:00Z,Germany,Bundesliga 1,Bayern München,SC Paderborn 07,Asian Handicap: Away +4.5,1.33,86,2026-12-03T01:10:01Z
 2026-12-04,1.6,2,2026-12-04T09:30:00Z,Georgia,Erovnuli Liga,Dila,Spaeri,Total - Home: Under 2.5,1.2,83,2026-12-03T01:10:01Z
+2026-12-05,1.51,1,2026-12-05T19:45:00Z,France,Ligue 2,Saint Etienne,Nancy,Total - Home: Under 2.5,1.24,87,2026-12-04T01:10:01Z
+2026-12-05,1.51,2,2026-12-05T17:00:00Z,Norway,Eliteserien,Valerenga,Rosenborg,Goals Over/Under: Under 5.5,1.22,86,2026-12-04T01:10:01Z

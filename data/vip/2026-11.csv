@@ -77,3 +77,6 @@ day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
 2026-11-26,football,2026-11-26T08:30:00Z,Indonesia,Liga 1,Borneo,Persita,Borneo under 2.5 goals,1.204,2,2-3,WON
 2026-11-26,football,2026-11-26T17:30:00Z,Saudi-Arabia,Pro League,Al-Faisaly,Al Diriyah,Al Diriyah under 2.5 goals,1.27,2,2-2,WON
 2026-11-26,football,2026-11-27T03:10:00Z,Mexico,Liga MX,León,Cruz Azul,Over 1.5 goals,1.241,2,0-4,WON
+2026-11-27,basketball,2026-11-28T01:00:00Z,,NBA,Boston Celtics,Atlanta Hawks,"Under 235.5 points, overtime included",1.26,2,86-87,WON
+2026-11-27,football,2026-11-27T08:40:00Z,Australia,A-League,Macarthur,Melbourne City,Under 12.5 corners,1.2,2,2-0,LOST
+2026-11-27,football,2026-11-27T17:00:00Z,Turkey,Super Lig,Rizespor,Kasımpaşa,Rizespor under 2.5 goals,1.29,2,3-2,LOST
