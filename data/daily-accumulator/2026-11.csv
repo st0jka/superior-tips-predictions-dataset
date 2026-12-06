@@ -53,3 +53,5 @@ day,ticket_price,ticket_grade,leg,kickoff_utc,country,league,home,away,pick,pric
 2026-11-27,1.26,WON,1,2026-11-27T16:00:00Z,Serbia,Super Liga,IMT Novi Beograd,Macva,Goals Over/Under: Under 3.5,1.26,81,2 - 1,WON
 2026-11-28,1.63,WON,1,2026-11-28T16:00:00Z,Israel,Ligat Ha'al,Hapoel Haifa,Ironi Tiberias,Goals Over/Under: Over 1.5,1.2,86,1 - 1,WON
 2026-11-28,1.63,WON,2,2026-11-28T16:30:00Z,Ecuador,Liga Pro,Universidad Catolica,Independiente del Valle,Goals Over/Under: Under 3.5,1.36,83,1 - 1,WON
+2026-11-29,1.56,LOST,1,2026-11-29T14:00:00Z,Malta,Premier League,Valletta FC,Hibernians,Total - Home: Under 2.5,1.21,89,4 - 1,LOST
+2026-11-29,1.56,LOST,2,2026-11-29T14:00:00Z,Iraq,Iraqi League,Al Karkh,Al Zawra'a,Goals Over/Under: Under 3.5,1.29,86,0 - 1,WON
