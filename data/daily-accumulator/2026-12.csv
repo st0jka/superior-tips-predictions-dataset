@@ -1,3 +1,5 @@
 day,ticket_price,ticket_grade,leg,kickoff_utc,country,league,home,away,pick,price,probability,result,leg_grade
 2026-12-01,1.5,LOST,1,2026-12-01T18:00:00Z,Romania,Cupa României,FCSB,Csikszereda,Corners Over Under: Under 12.5,1.23,83,4 - 0,WON
 2026-12-01,1.5,LOST,2,2026-12-01T20:00:00Z,Spain,Copa del Rey,FC Cartagena,Elche,Goals Over/Under: Under 4.5,1.22,83,3 - 3,LOST
+2026-12-02,1.5,LOST,1,2026-12-02T19:45:00Z,Scotland,Premiership,Falkirk,Motherwell,Goals Over/Under: Over 1.5,1.2,83,1 - 1,WON
+2026-12-02,1.5,LOST,2,2026-12-02T23:00:00Z,Argentina,Copa Argentina,Boca Juniors,Platense,Total - Home: Under 2.5,1.25,81,3 - 0,LOST

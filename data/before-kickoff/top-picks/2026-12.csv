@@ -44,3 +44,8 @@ day,rank,bet_of_the_day,kickoff_utc,country,league,home,away,pick,price,probabil
 2026-12-09,3,no,2026-12-09T17:45:00Z,World,UEFA Champions League,Slovan Bratislava,Shakhtar Donetsk,Away Goals: Under 2.5,1.42,80,2026-12-08T01:10:01Z
 2026-12-09,4,no,2026-12-09T18:00:00Z,Egypt,Premier League,Zamalek SC,AL Masry,Goals: Under 3.5,1.29,79,2026-12-08T01:10:01Z
 2026-12-09,5,no,2026-12-09T12:00:00Z,Indonesia,Liga 1,Persebaya Surabaya,Dewa United,Goals: Under 3.5,1.36,79,2026-12-08T01:10:01Z
+2026-12-10,1,yes,2026-12-10T20:00:00Z,World,UEFA Europa League,Lyon,Union St. Gilloise,Home Goals: Under 2.5,1.2,86,2026-12-09T01:10:01Z
+2026-12-10,2,no,2026-12-10T17:45:00Z,World,UEFA Europa Conference League,SC Freiburg,Panathinaikos,Home Goals: Under 2.5,1.29,86,2026-12-09T01:10:01Z
+2026-12-10,3,no,2026-12-10T17:45:00Z,World,UEFA Europa League,Hapoel Beer Sheva,Juventus,Goals: Over 1.5,1.2,83,2026-12-09T01:10:01Z
+2026-12-10,4,no,2026-12-10T17:45:00Z,World,UEFA Europa League,Omonia Nicosia,Celtic,Goals: Over 1.5,1.2,83,2026-12-09T01:10:01Z
+2026-12-10,5,no,2026-12-10T15:00:00Z,Egypt,Premier League,Asyut Petroleum,Masr,Goals: Under 3.5,1.22,83,2026-12-09T01:10:01Z
