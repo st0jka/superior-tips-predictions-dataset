@@ -1,0 +1,8 @@
+day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
+2026-12-03,basketball,2026-12-03T17:30:00Z,,Euroleague,Anadolu Efes,Valencia,"Under 179.5 points, overtime included",1.892,1,78-79,WON
+2026-12-03,football,2026-12-03T17:45:00Z,Netherlands,KNVB Beker,Emmen,Utrecht,Over 2.5 goals,1.423,1,2-5,WON
+2026-12-03,football,2026-12-03T20:00:00Z,England,Premier League,Tottenham,Fulham,Fulham under 1.5 goals,1.341,2,1-1,WON
+2026-12-03,football,2026-12-03T20:00:00Z,Spain,Copa del Rey,Amorebieta,Osasuna,Under 3.5 goals,1.546,1,0-3,WON
+2026-12-03,football,2026-12-03T20:00:00Z,Spain,Copa del Rey,CD Coria,Málaga,Both teams to score,1.58,1,0-2,LOST
+2026-12-03,football,2026-12-03T20:00:00Z,Spain,Copa del Rey,Real Jaén,Valencia,Over 2 goals,1.326,1,0-2,VOID
+2026-12-03,football,2026-12-04T03:00:00Z,Mexico,Liga MX,Monterrey,Chivas,Under 3.5 goals,1.328,1,0-0,WON

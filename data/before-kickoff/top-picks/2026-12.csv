@@ -49,3 +49,8 @@ day,rank,bet_of_the_day,kickoff_utc,country,league,home,away,pick,price,probabil
 2026-12-10,3,no,2026-12-10T17:45:00Z,World,UEFA Europa League,Hapoel Beer Sheva,Juventus,Goals: Over 1.5,1.2,83,2026-12-09T01:10:01Z
 2026-12-10,4,no,2026-12-10T17:45:00Z,World,UEFA Europa League,Omonia Nicosia,Celtic,Goals: Over 1.5,1.2,83,2026-12-09T01:10:01Z
 2026-12-10,5,no,2026-12-10T15:00:00Z,Egypt,Premier League,Asyut Petroleum,Masr,Goals: Under 3.5,1.22,83,2026-12-09T01:10:01Z
+2026-12-11,1,yes,2026-12-11T10:45:00Z,Australia,A-League,Perth Glory,Melbourne City,Away Goals: Under 2.5,1.23,83,2026-12-10T01:10:01Z
+2026-12-11,2,no,2026-12-11T11:40:00Z,Saudi-Arabia,Pro League,Al-Qadisiyah FC,Al-Fateh,Match Winner: Home,1.25,82,2026-12-10T01:10:01Z
+2026-12-11,3,no,2026-12-11T19:45:00Z,France,Ligue 1,Auxerre,Toulouse,Double Chance: Draw/Away,1.22,79,2026-12-10T01:10:01Z
+2026-12-11,4,no,2026-12-11T20:15:00Z,Portugal,Primeira Liga,Academico Viseu,Arouca,Away Goals: Over 0.5,1.28,75,2026-12-10T01:10:01Z
+2026-12-11,5,no,2026-12-11T08:40:00Z,Australia,A-League,Adelaide United,Macarthur,Away Goals: Under 2.5,1.21,74,2026-12-10T01:10:01Z
