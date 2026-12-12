@@ -59,3 +59,8 @@ day,rank,bet_of_the_day,kickoff_utc,country,league,home,away,pick,price,probabil
 2026-12-12,3,no,2026-12-12T20:00:00Z,Spain,La Liga,Real Betis,Racing Santander,Goals: Under 5.5,1.25,82,2026-12-11T01:10:01Z
 2026-12-12,4,no,2026-12-12T20:30:00Z,Portugal,Primeira Liga,GIL Vicente,Sporting CP,Away Goals: Under 2.5,1.33,82,2026-12-11T01:10:01Z
 2026-12-12,5,no,2026-12-12T17:00:00Z,Italy,Serie A,Lecce,Sassuolo,Home Goals: Over 0.5,1.25,81,2026-12-11T01:10:01Z
+2026-12-13,1,yes,2026-12-13T20:00:00Z,Morocco,Botola Pro,UTS Rabat,FAR Rabat,Goals: Under 3.5,1.2,86,2026-12-12T01:10:01Z
+2026-12-13,2,no,2026-12-13T18:15:00Z,Belgium,Jupiler Pro League,Gent,St. Truiden,Home Goals: Under 2.5,1.2,86,2026-12-12T01:10:01Z
+2026-12-13,3,no,2026-12-13T13:30:00Z,Netherlands,Eredivisie,Groningen,Feyenoord,Home Goals: Over 0.5,1.23,85,2026-12-12T01:10:01Z
+2026-12-13,4,no,2026-12-13T17:30:00Z,Belgium,Jupiler Pro League,KV Mechelen,Union St. Gilloise,Goals: Under 4.5,1.22,84,2026-12-12T01:10:01Z
+2026-12-13,5,no,2026-12-13T18:00:00Z,Portugal,Primeira Liga,Guimaraes,Alverca,Home Goals: Under 2.5,1.19,83,2026-12-12T01:10:01Z
