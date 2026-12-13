@@ -28,3 +28,20 @@ day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
 2026-12-05,football,2026-12-05T20:00:00Z,Spain,La Liga,Barcelona,Celta Vigo,Barcelona -1.5 Asian handicap,1.555,1,4-1,WON
 2026-12-05,football,2026-12-06T00:30:00Z,USA,Major League Soccer,New England,Columbus,Both teams to score,1.74,1,2-1,WON
 2026-12-05,football,2026-12-06T03:00:00Z,Mexico,Liga MX,Cruz Azul,Toluca,Cruz Azul 0 Asian handicap,1.613,1,2-0,WON
+2026-12-06,basketball,2026-12-06T12:00:00Z,,Basket League,Mykonos,Panathinaikos,"Mykonos +19.5, overtime included",1.617,1,72-89,WON
+2026-12-06,basketball,2026-12-06T18:00:00Z,,ABA League,Spartak,Dubai,"Dubai to win, overtime included",1.255,2,80-82,WON
+2026-12-06,football,2026-12-06T12:15:00Z,England,FA Cup,Salisbury,Blackpool,Salisbury +1.5 Asian handicap,1.507,2,0-3,LOST
+2026-12-06,football,2026-12-06T13:30:00Z,Netherlands,Eredivisie,Ajax,Utrecht,Over 2.5 goals,1.358,1,4-0,WON
+2026-12-06,football,2026-12-06T14:00:00Z,Cyprus,1. Division,Pafos,Digenis Ypsonas,Pafos to win,1.28,1,2-0,WON
+2026-12-06,football,2026-12-06T14:00:00Z,England,Premier League,Newcastle,Sunderland,Under 3.5 goals,1.421,2,0-1,WON
+2026-12-06,football,2026-12-06T14:00:00Z,Italy,Serie A,Lazio,Atalanta,Lazio Over 1.5 goals,1.698,1,2-2,WON
+2026-12-06,football,2026-12-06T14:30:00Z,Germany,Bundesliga 1,Schalke,Dortmund,Dortmund 0 Asian handicap,1.333,1,0-1,WON
+2026-12-06,football,2026-12-06T15:15:00Z,Spain,La Liga,Athletic Club,Real Madrid,Real Madrid 0 Asian handicap,1.31,1,1-1,VOID
+2026-12-06,football,2026-12-06T16:30:00Z,England,Premier League,Tottenham,Arsenal,Arsenal 0 Asian handicap,1.529,1,1-1,VOID
+2026-12-06,football,2026-12-06T17:00:00Z,Italy,Serie A,Juventus,Udinese,Juventus to win,1.522,1,4-0,WON
+2026-12-06,football,2026-12-06T17:30:00Z,Greece,Super League 1,PAOK,Volos,PAOK to win,1.214,1,2-0,WON
+2026-12-06,football,2026-12-06T19:00:00Z,Brazil,Copa Do Brasil,Grêmio,Palmeiras,Under 2.5 goals,1.684,1,1-2,LOST
+2026-12-06,football,2026-12-06T19:45:00Z,France,Ligue 1,Marseille,Nice,Over 2.5 goals,1.68,1,1-0,LOST
+2026-12-06,football,2026-12-06T19:45:00Z,Italy,Serie A,AC Milan,Parma,Milan to win,1.284,2,1-0,WON
+2026-12-06,football,2026-12-06T20:00:00Z,Spain,La Liga,Atlético Madrid,Real Betis,Atletico Madrid to win,1.711,1,5-6,LOST
+2026-12-06,football,2026-12-07T02:07:00Z,Mexico,Liga MX,Chivas,Monterrey,Chivas +0.5 Asian handicap,1.284,2,1-1,WON
