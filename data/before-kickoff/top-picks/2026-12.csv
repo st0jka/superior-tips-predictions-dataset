@@ -79,3 +79,8 @@ day,rank,bet_of_the_day,kickoff_utc,country,league,home,away,pick,price,probabil
 2026-12-16,3,no,2026-12-16T20:00:00Z,Italy,Coppa Italia,Napoli,Fiorentina,Corners: Over 6.5,1.24,82,2026-12-15T01:10:01Z
 2026-12-16,4,no,2026-12-16T19:30:00Z,England,League Cup,Crystal Palace,Sunderland,Home Goals: Over 0.5,1.2,80,2026-12-15T01:10:01Z
 2026-12-16,5,no,2026-12-16T14:30:00Z,Saudi-Arabia,Pro League,Al-Fateh,Al Kholood,Goals: Under 4.5,1.29,77,2026-12-15T01:10:01Z
+2026-12-17,1,yes,2026-12-17T20:00:00Z,World,UEFA Europa Conference League,FC Lugano,St. Truiden,Home Goals: Under 2.5,1.2,82,2026-12-16T01:10:01Z
+2026-12-17,2,no,2026-12-17T20:00:00Z,World,UEFA Europa Conference League,Panathinaikos,Brighton,Away Goals: Under 2.5,1.19,81,2026-12-16T01:10:01Z
+2026-12-17,3,no,2026-12-17T20:00:00Z,World,UEFA Europa Conference League,CSKA Sofia,FC Thun,Double Chance: Home/Draw,1.25,77,2026-12-16T01:10:01Z
+2026-12-17,4,no,2026-12-17T20:00:00Z,World,UEFA Europa Conference League,FC Midtjylland,HNK Hajduk Split,Double Chance: Home/Draw,1.28,75,2026-12-16T01:10:01Z
+2026-12-17,5,no,2026-12-17T20:00:00Z,World,UEFA Europa Conference League,Universitatea Craiova,FC Copenhagen,Goals: Under 3.5,1.36,75,2026-12-16T01:10:01Z

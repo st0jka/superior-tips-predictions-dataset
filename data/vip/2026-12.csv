@@ -63,3 +63,13 @@ day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
 2026-12-08,football,2026-12-08T20:00:00Z,World,UEFA Champions League,Manchester United,RB Leipzig,Both teams to score,1.28,2,1-1,WON
 2026-12-08,football,2026-12-08T20:00:00Z,World,UEFA Champions League,Napoli,Club Brugge,Over 2.5 goals,1.416,1,2-1,WON
 2026-12-08,football,2026-12-08T23:00:00Z,Peru,Primera Division,Universitario,Alianza Lima,Universitario +0.5 Asian handicap,1.299,2,0-1,LOST
+2026-12-09,football,2026-12-09T17:45:00Z,World,UEFA Champions League,Real Betis,Como,Real Betis +0.25 Asian handicap (half win on a draw),1.819,1,0-0,HALF_WON
+2026-12-09,football,2026-12-09T17:45:00Z,World,UEFA Champions League,Slovan Bratislava,Shakhtar Donetsk,Both teams to score: No,1.85,1,0-3,WON
+2026-12-09,football,2026-12-09T20:00:00Z,England,Championship,Southampton,Burnley,Southampton to win,1.725,1,1-1,LOST
+2026-12-09,football,2026-12-09T20:00:00Z,World,UEFA Champions League,Arsenal,Real Madrid,Both teams to score,1.57,1,2-4,WON
+2026-12-09,football,2026-12-09T20:00:00Z,World,UEFA Champions League,Borussia Dortmund,Inter,Inter Over 1.5 goals,1.781,1,2-1,LOST
+2026-12-09,football,2026-12-09T20:00:00Z,World,UEFA Champions League,LASK,Fenerbahçe,Fenerbahçe +0.5 Asian handicap,1.446,1,2-2,WON
+2026-12-09,football,2026-12-09T20:00:00Z,World,UEFA Champions League,Lens,Bodø/Glimt,Over 2.5 goals,1.473,1,4-0,WON
+2026-12-09,football,2026-12-09T20:00:00Z,World,UEFA Champions League,Liverpool,Porto,Porto Over 0.5 goals,1.414,1,1-2,WON
+2026-12-09,football,2026-12-09T20:00:00Z,World,UEFA Champions League,PSV,Atlético Madrid,Both teams to score,1.48,1,1-1,WON
+2026-12-09,football,2026-12-09T20:00:00Z,World,UEFA Champions League,Stuttgart,Lille,Stuttgart +0.5 Asian handicap,1.355,1,0-1,LOST
