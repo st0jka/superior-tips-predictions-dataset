@@ -73,3 +73,15 @@ day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
 2026-12-09,football,2026-12-09T20:00:00Z,World,UEFA Champions League,Liverpool,Porto,Porto Over 0.5 goals,1.414,1,1-2,WON
 2026-12-09,football,2026-12-09T20:00:00Z,World,UEFA Champions League,PSV,Atlético Madrid,Both teams to score,1.48,1,1-1,WON
 2026-12-09,football,2026-12-09T20:00:00Z,World,UEFA Champions League,Stuttgart,Lille,Stuttgart +0.5 Asian handicap,1.355,1,0-1,LOST
+2026-12-10,football,2026-12-10T12:00:00Z,Serbia,Super Liga,Radnicki 1923,Partizan,Both teams to score,1.52,1,1-3,WON
+2026-12-10,football,2026-12-10T17:45:00Z,World,UEFA Europa Conference League,Freiburg,Panathinaikos,Freiburg Over 1.5 goals,1.662,1,2-1,WON
+2026-12-10,football,2026-12-10T17:45:00Z,World,UEFA Europa Conference League,Lincoln Red Imps,Midtjylland,Midtjylland -1.25 Asian handicap (half stake lost on a one-goal win),1.531,1,0-4,WON
+2026-12-10,football,2026-12-10T17:45:00Z,World,UEFA Europa Conference League,Riga,Atalanta,Atalanta to win,1.487,1,1-6,WON
+2026-12-10,football,2026-12-10T17:45:00Z,World,UEFA Europa Conference League,Trabzonspor,Jablonec,Trabzonspor to win,1.411,1,2-0,WON
+2026-12-10,football,2026-12-10T17:45:00Z,World,UEFA Europa League,Celje,Olympiakos,Olympiakos to win,1.51,1,1-1,LOST
+2026-12-10,football,2026-12-10T17:45:00Z,World,UEFA Europa League,Hapoel Beer Sheva,Juventus,Juventus to win,1.284,1,1-5,WON
+2026-12-10,football,2026-12-10T18:00:00Z,Egypt,Premier League,Ghazl El Mehalla,Al Ahly,Al Ahly to win,1.5,1,1-2,WON
+2026-12-10,football,2026-12-10T20:00:00Z,World,UEFA Europa Conference League,Brighton,Monaco,Brighton to win,1.557,1,2-2,LOST
+2026-12-10,football,2026-12-10T20:00:00Z,World,UEFA Europa Conference League,Hearts,Borac Banja Luka,Hearts Over 1.5 goals,1.529,1,1-0,LOST
+2026-12-10,football,2026-12-10T20:00:00Z,World,UEFA Europa League,Leverkusen,Beşiktaş,Over 2.5 goals,1.314,1,4-0,WON
+2026-12-10,football,2026-12-10T20:00:00Z,World,UEFA Europa League,Lyon,Union SG,Union SG +0.5 Asian handicap,1.61,1,2-2,WON
