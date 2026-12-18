@@ -35,3 +35,5 @@ day,ticket_price,leg,kickoff_utc,country,league,home,away,pick,price,probability
 2026-12-17,1.5,2,2026-12-17T10:00:00Z,Azerbaidjan,Birinci Dəstə,Zaqatala,Karvan,Match Winner: Away,1.2,82,2026-12-17T01:10:01Z
 2026-12-18,1.54,1,2026-12-18T19:45:00Z,Belgium,Jupiler Pro League,Antwerp,OH Leuven,Goals Over/Under: Under 4.5,1.22,82,2026-12-17T01:10:01Z
 2026-12-18,1.54,2,2026-12-18T19:30:00Z,Germany,Bundesliga 1,Bayern München,Werder Bremen,Asian Handicap: Away +3.5,1.26,82,2026-12-17T01:10:01Z
+2026-12-19,1.57,1,2026-12-19T15:00:00Z,England,League One,Wigan,Peterborough,Goals Over/Under: Under 4.5,1.22,86,2026-12-18T01:10:01Z
+2026-12-19,1.57,2,2026-12-19T12:30:00Z,England,League One,Barnsley,Huddersfield,Goals Over/Under: Under 4.5,1.29,83,2026-12-18T01:10:01Z
