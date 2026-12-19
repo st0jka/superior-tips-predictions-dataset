@@ -96,3 +96,15 @@ day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
 2026-12-11,football,2026-12-11T20:00:00Z,England,Championship,Bolton,Wrexham,Wrexham Over 0.5 goals,1.375,2,1-0,LOST
 2026-12-11,football,2026-12-11T20:00:00Z,Spain,La Liga,Elche,Sevilla,Sevilla Over 1 goals,1.352,1,0-0,LOST
 2026-12-11,football,2026-12-12T01:00:00Z,Mexico,Liga MX Femenil,Pumas UNAM W,América W,Both teams to score,1.48,1,2-2,WON
+2026-12-12,basketball,2026-12-12T22:00:00Z,,NBA,Memphis Grizzlies,Milwaukee Bucks,"Memphis to win, overtime included",1.343,1,136-103,WON
+2026-12-12,football,2026-12-12T14:30:00Z,Germany,Bundesliga 1,Dortmund,Augsburg,Dortmund Over 1.5 goals,1.398,1,4-2,WON
+2026-12-12,football,2026-12-12T14:30:00Z,Germany,Bundesliga 1,Köln,Leipzig,Leipzig Over 1.5 goals,1.448,1,4-1,LOST
+2026-12-12,football,2026-12-12T15:15:00Z,Spain,La Liga,Villarreal,Rayo Vallecano,Villarreal to win,1.684,1,2-0,WON
+2026-12-12,football,2026-12-12T15:30:00Z,Netherlands,Eredivisie,Utrecht,Fortuna Sittard,Fortuna Sittard Over 0.5 goals,1.377,2,1-0,LOST
+2026-12-12,football,2026-12-12T16:00:00Z,Turkey,Super Lig,Eyüpspor,Galatasaray,Galatasaray -1.5 Asian handicap,1.42,1,0-4,WON
+2026-12-12,football,2026-12-12T16:15:00Z,France,Ligue 1,PSG,Paris FC,PSG to win,1.566,1,2-0,WON
+2026-12-12,football,2026-12-12T17:00:00Z,World,FIFA Intercontinental Cup,Palmeiras,Mamelodi Sundowns,Palmeiras to win (90 minutes),1.51,1,0-0,LOST
+2026-12-12,football,2026-12-12T19:30:00Z,Switzerland,Super League,Young Boys,Lausanne,Young Boys Over 1.5 goals,1.323,2,5-1,WON
+2026-12-12,football,2026-12-12T19:45:00Z,Belgium,Jupiler Pro League,Zulte Waregem,Standard Liège,Both teams to score,1.7,1,4-2,WON
+2026-12-12,football,2026-12-12T20:00:00Z,Spain,La Liga,Betis,Racing Santander,Betis to win,1.476,1,1-1,LOST
+2026-12-12,football,2026-12-12T20:30:00Z,Portugal,Primeira Liga,Gil Vicente,Sporting,Sporting +0 Asian handicap,1.359,1,0-4,WON

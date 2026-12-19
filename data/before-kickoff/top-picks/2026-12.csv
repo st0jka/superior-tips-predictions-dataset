@@ -94,3 +94,8 @@ day,rank,bet_of_the_day,kickoff_utc,country,league,home,away,pick,price,probabil
 2026-12-19,3,no,2026-12-19T14:30:00Z,Germany,Bundesliga 1,Bayer Leverkusen,Eintracht Frankfurt,Goals: Under 5.5,1.3,82,2026-12-18T01:10:01Z
 2026-12-19,4,no,2026-12-19T14:30:00Z,Germany,Bundesliga 1,FC Augsburg,SC Paderborn 07,Double Chance: Home/Draw,1.19,81,2026-12-18T01:10:01Z
 2026-12-19,5,no,2026-12-19T06:00:00Z,Australia,A-League,Brisbane Roar,Western Sydney Wanderers,Goals: Under 4.5,1.22,81,2026-12-18T01:10:01Z
+2026-12-20,1,yes,2026-12-20T18:00:00Z,Morocco,Botola Pro,CR Khemis Zemamra,Kawkab Marrakech,Goals: Under 3.5,1.2,84,2026-12-19T01:10:01Z
+2026-12-20,2,no,2026-12-20T18:00:00Z,Portugal,Primeira Liga,Estrela,Maritimo,Home Goals: Under 2.5,1.2,84,2026-12-19T01:10:01Z
+2026-12-20,3,no,2026-12-20T18:30:00Z,Germany,Bundesliga 1,FC Schalke 04,Borussia Mönchengladbach,Home Goals: Over 0.5,1.2,84,2026-12-19T01:10:01Z
+2026-12-20,4,no,2026-12-20T17:30:00Z,Spain,La Liga,Alaves,Elche,Home Goals: Over 0.5,1.2,82,2026-12-19T01:10:01Z
+2026-12-20,5,no,2026-12-20T19:45:00Z,Italy,Serie A,Atalanta,Napoli,Home Goals: Over 0.5,1.24,82,2026-12-19T01:10:01Z
