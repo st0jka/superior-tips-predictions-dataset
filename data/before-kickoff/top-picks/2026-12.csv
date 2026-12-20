@@ -99,3 +99,8 @@ day,rank,bet_of_the_day,kickoff_utc,country,league,home,away,pick,price,probabil
 2026-12-20,3,no,2026-12-20T18:30:00Z,Germany,Bundesliga 1,FC Schalke 04,Borussia Mönchengladbach,Home Goals: Over 0.5,1.2,84,2026-12-19T01:10:01Z
 2026-12-20,4,no,2026-12-20T17:30:00Z,Spain,La Liga,Alaves,Elche,Home Goals: Over 0.5,1.2,82,2026-12-19T01:10:01Z
 2026-12-20,5,no,2026-12-20T19:45:00Z,Italy,Serie A,Atalanta,Napoli,Home Goals: Over 0.5,1.24,82,2026-12-19T01:10:01Z
+2026-12-21,1,yes,2026-12-21T20:00:00Z,Spain,La Liga,Athletic Club,Real Betis,Home Goals: Over 0.5,1.21,81,2026-12-20T01:10:01Z
+2026-12-21,2,no,2026-12-21T08:00:00Z,Australia,A-League,Macarthur,Central Coast Mariners,Double Chance: Home/Draw,1.21,80,2026-12-20T01:10:01Z
+2026-12-21,3,no,2026-12-21T18:45:00Z,Portugal,Primeira Liga,Rio Ave,Benfica,Corners: Under 12.5,1.29,78,2026-12-20T01:10:01Z
+2026-12-21,4,no,2026-12-21T20:00:00Z,England,Premier League,Chelsea,Aston Villa,Home Goals: Under 2.5,1.37,78,2026-12-20T01:10:01Z
+2026-12-21,5,no,2026-12-21T20:45:00Z,Portugal,Primeira Liga,Famalicao,FC Porto,Corners: Under 11.5,1.24,73,2026-12-20T01:10:01Z

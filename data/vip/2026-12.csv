@@ -108,3 +108,6 @@ day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
 2026-12-12,football,2026-12-12T19:45:00Z,Belgium,Jupiler Pro League,Zulte Waregem,Standard Liège,Both teams to score,1.7,1,4-2,WON
 2026-12-12,football,2026-12-12T20:00:00Z,Spain,La Liga,Betis,Racing Santander,Betis to win,1.476,1,1-1,LOST
 2026-12-12,football,2026-12-12T20:30:00Z,Portugal,Primeira Liga,Gil Vicente,Sporting,Sporting +0 Asian handicap,1.359,1,0-4,WON
+2026-12-13,football,2026-12-13T11:15:00Z,Netherlands,Eredivisie,PSV,Telstar,PSV Over 2.5 goals,1.42,1,4-1,WON
+2026-12-13,football,2026-12-13T18:15:00Z,Belgium,Jupiler Pro League,Gent,St. Truiden,Over 2.25 goals,1.487,1,2-2,WON
+2026-12-13,football,2026-12-13T20:00:00Z,Morocco,Botola Pro,UTS Rabat,FAR Rabat,Under 3.5 goals,1.22,1,0-1,WON
