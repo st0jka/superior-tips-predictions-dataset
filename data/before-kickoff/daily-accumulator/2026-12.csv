@@ -39,3 +39,5 @@ day,ticket_price,leg,kickoff_utc,country,league,home,away,pick,price,probability
 2026-12-19,1.57,2,2026-12-19T12:30:00Z,England,League One,Barnsley,Huddersfield,Goals Over/Under: Under 4.5,1.29,83,2026-12-18T01:10:01Z
 2026-12-20,1.51,1,2026-12-20T18:30:00Z,Germany,Bundesliga 1,FC Schalke 04,Borussia Mönchengladbach,Total - Home: Over 0.5,1.2,84,2026-12-19T01:10:01Z
 2026-12-20,1.51,2,2026-12-20T08:00:00Z,Australia,A-League,Adelaide United,Newcastle Jets,Total - Away: Under 2.5,1.26,82,2026-12-19T01:10:01Z
+2026-12-21,1.59,1,2026-12-21T20:00:00Z,Spain,La Liga,Athletic Club,Real Betis,Total - Home: Over 0.5,1.21,81,2026-12-21T01:10:01Z
+2026-12-21,1.59,2,2026-12-21T13:00:00Z,Ethiopia,Premier League,Negelle Arsi,Welwalo Adigrat Uni,Goals Over/Under: Under 2.5,1.31,77,2026-12-21T01:10:01Z
