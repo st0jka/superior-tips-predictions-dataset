@@ -41,3 +41,7 @@ day,ticket_price,leg,kickoff_utc,country,league,home,away,pick,price,probability
 2026-12-20,1.51,2,2026-12-20T08:00:00Z,Australia,A-League,Adelaide United,Newcastle Jets,Total - Away: Under 2.5,1.26,82,2026-12-19T01:10:01Z
 2026-12-21,1.59,1,2026-12-21T20:00:00Z,Spain,La Liga,Athletic Club,Real Betis,Total - Home: Over 0.5,1.21,81,2026-12-21T01:10:01Z
 2026-12-21,1.59,2,2026-12-21T13:00:00Z,Ethiopia,Premier League,Negelle Arsi,Welwalo Adigrat Uni,Goals Over/Under: Under 2.5,1.31,77,2026-12-21T01:10:01Z
+2026-12-22,1.6,1,2026-12-22T19:00:00Z,England,EFL Trophy,Notts County,Blackpool,Goals Over/Under: Under 4.5,1.24,87,2026-12-22T01:10:01Z
+2026-12-22,1.6,2,2026-12-22T18:00:00Z,Egypt,Premier League,National Bank of Egypt,Olympic El Qanah,Goals Over/Under: Under 3.5,1.29,78,2026-12-22T01:10:01Z
+2026-12-23,1.5,1,2026-12-23T12:50:00Z,United-Arab-Emirates,Pro League,Hatta SC,Dubai United,Goals Over/Under: Over 1.5,1.2,84,2026-12-22T01:10:01Z
+2026-12-23,1.5,2,2026-12-23T13:00:00Z,Malaysia,Super League,Terengganu,Kuching City,Total - Away: Under 2.5,1.25,79,2026-12-22T01:10:01Z

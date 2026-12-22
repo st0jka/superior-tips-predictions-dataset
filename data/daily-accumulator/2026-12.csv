@@ -27,3 +27,5 @@ day,ticket_price,ticket_grade,leg,kickoff_utc,country,league,home,away,pick,pric
 2026-12-13,1.63,WON,2,2026-12-13T14:00:00Z,Italy,Serie B,Cremonese,Carrarese,Total - Home: Under 2.5,1.27,86,2 - 2,WON
 2026-12-14,1.53,LOST,1,2026-12-14T15:00:00Z,Egypt,Premier League,Masr,Petrojet,Goals Over/Under: Under 3.5,1.25,82,5 - 2,LOST
 2026-12-14,1.53,LOST,2,2026-12-14T17:30:00Z,Italy,Serie A,Atalanta,Genoa,Double Chance: Home/Draw,1.22,79,3 - 0,WON
+2026-12-15,1.55,WON,1,2026-12-15T12:15:00Z,Lebanon,Premier League,Shabab Al Sahel,Al Akhaa Al Ahli,Goals Over/Under: Under 3.5,1.29,86,0 - 0,WON
+2026-12-15,1.55,WON,2,2026-12-15T19:45:00Z,Scotland,League One,Cove Rangers,East Kilbride,Goals Over/Under: Over 1.5,1.2,82,1 - 2,WON

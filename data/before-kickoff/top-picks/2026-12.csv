@@ -104,3 +104,9 @@ day,rank,bet_of_the_day,kickoff_utc,country,league,home,away,pick,price,probabil
 2026-12-21,3,no,2026-12-21T18:45:00Z,Portugal,Primeira Liga,Rio Ave,Benfica,Corners: Under 12.5,1.29,78,2026-12-20T01:10:01Z
 2026-12-21,4,no,2026-12-21T20:00:00Z,England,Premier League,Chelsea,Aston Villa,Home Goals: Under 2.5,1.37,78,2026-12-20T01:10:01Z
 2026-12-21,5,no,2026-12-21T20:45:00Z,Portugal,Primeira Liga,Famalicao,FC Porto,Corners: Under 11.5,1.24,73,2026-12-20T01:10:01Z
+2026-12-22,1,yes,2026-12-22T15:00:00Z,Egypt,Premier League,Abu Qair Semad,Wadi Degla,Goals: Under 3.5,1.2,81,2026-12-22T01:10:01Z
+2026-12-22,2,no,2026-12-22T18:45:00Z,Portugal,Primeira Liga,SC Braga,Academico Viseu,Corners: Over 6.5,1.22,79,2026-12-22T01:10:01Z
+2026-12-22,3,no,2026-12-22T18:00:00Z,Egypt,Premier League,National Bank of Egypt,Olympic El Qanah,Goals: Under 3.5,1.29,78,2026-12-22T01:10:01Z
+2026-12-22,4,no,2026-12-22T08:30:00Z,Indonesia,Liga 1,Malut United,PSS Sleman,Goals: Under 4.5,1.36,78,2026-12-22T01:10:01Z
+2026-12-22,5,no,2026-12-22T18:00:00Z,Egypt,Premier League,Ghazl El Mehalla,El Mokawloon,Double Chance: Draw/Away,1.21,75,2026-12-22T01:10:01Z
+2026-12-23,1,yes,2026-12-23T18:00:00Z,Egypt,Premier League,Zamalek SC,El Geish,Goals: Under 3.5,1.2,83,2026-12-22T01:10:01Z
