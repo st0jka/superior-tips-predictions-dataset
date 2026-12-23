@@ -110,3 +110,7 @@ day,rank,bet_of_the_day,kickoff_utc,country,league,home,away,pick,price,probabil
 2026-12-22,4,no,2026-12-22T08:30:00Z,Indonesia,Liga 1,Malut United,PSS Sleman,Goals: Under 4.5,1.36,78,2026-12-22T01:10:01Z
 2026-12-22,5,no,2026-12-22T18:00:00Z,Egypt,Premier League,Ghazl El Mehalla,El Mokawloon,Double Chance: Draw/Away,1.21,75,2026-12-22T01:10:01Z
 2026-12-23,1,yes,2026-12-23T18:00:00Z,Egypt,Premier League,Zamalek SC,El Geish,Goals: Under 3.5,1.2,83,2026-12-22T01:10:01Z
+2026-12-23,2,no,2026-12-23T18:00:00Z,Morocco,Botola Pro,Maghreb Fès,Moghreb Tetouan,Goals: Under 3.5,1.22,83,2026-12-23T01:10:01Z
+2026-12-23,3,no,2026-12-23T15:00:00Z,Egypt,Premier League,AL Masry,El Gouna FC,Goals: Under 3.5,1.22,79,2026-12-23T01:10:01Z
+2026-12-23,4,no,2026-12-23T13:00:00Z,Turkey,Cup,Erzurum BB,Antalyaspor,Home Goals: Under 2.5,1.38,77,2026-12-23T01:10:01Z
+2026-12-23,5,no,2026-12-23T09:30:00Z,Japan,Emperor’s Cup,Sanfrecce Hiroshima,Gamba Osaka,Home Goals: Under 2.5,1.32,76,2026-12-23T01:10:01Z

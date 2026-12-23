@@ -132,3 +132,13 @@ day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
 2026-12-15,football,2026-12-15T20:00:00Z,Italy,Coppa Italia,Bologna,Palermo,Bologna to win,1.571,1,1-1,LOST
 2026-12-15,football,2026-12-15T20:00:00Z,Spain,Copa del Rey,Cartagena,Sevilla,Both teams to score,1.54,1,1-1,WON
 2026-12-15,football,2026-12-15T20:00:00Z,Spain,Copa del Rey,Zaragoza,Barcelona,Barcelona -1.5 Asian handicap,1.35,1,0-3,WON
+2026-12-16,basketball,2026-12-16T19:30:00Z,,Euroleague,Baskonia,Barcelona,"Baskonia +3.5 points, overtime included",1.68,1,78-72,WON
+2026-12-16,football,2026-12-16T10:00:00Z,Japan,J1 League,Kashima Antlers,Machida Zelvia,Machida Zelvia +0.5 Asian handicap,1.393,1,1-0,LOST
+2026-12-16,football,2026-12-16T18:00:00Z,Spain,Copa del Rey,Girona,Alavés,Alavés +0.5 Asian handicap,1.392,1,0-3,WON
+2026-12-16,football,2026-12-16T19:00:00Z,Poland,Ekstraklasa,Jagiellonia,Pogoń Szczecin,Jagiellonia under 2.5 goals,1.25,1,1-0,WON
+2026-12-16,football,2026-12-16T19:30:00Z,England,League Cup,Crystal Palace,Sunderland,Crystal Palace over 0.5 goals,1.202,1,1-0,WON
+2026-12-16,football,2026-12-16T20:00:00Z,Spain,Copa del Rey,Rayo Majadahonda,Osasuna,Rayo Majadahonda under 1.5 goals,1.25,1,2-1,LOST
+2026-12-16,football,2026-12-16T20:00:00Z,Spain,Copa del Rey,Sant Andreu,Valencia,Sant Andreu under 1.5 goals,1.288,1,1-2,WON
+2026-12-16,football,2026-12-16T20:00:00Z,World,UEFA Champions League Women,Bayern Munich,Barcelona,Both teams to score,1.37,1,4-2,WON
+2026-12-16,football,2026-12-16T20:00:00Z,World,UEFA Champions League Women,Inter Milan,Arsenal,Inter Milan over 0.5 goals,1.495,1,1-6,WON
+2026-12-16,football,2026-12-16T20:00:00Z,World,UEFA Champions League Women,Lyon,Häcken,Häcken under 0.5 goals,1.438,1,2-0,WON
