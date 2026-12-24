@@ -4,6 +4,11 @@ The data is append only: a published row is never rewritten. When a rule that pr
 it applies forward and the change is dated here, so the rule behind any row can be read from its
 `date_utc` alone.
 
+## 2026-12-24
+
+VIP doubles join `data/vip/`, back to the first one on 2026-12-16. Each is one row, described in the
+README. Until now the file left them out.
+
 ## 2026-11-11
 
 The dataset now holds the three products a reader is told to play: Top picks, the Daily Accumulator

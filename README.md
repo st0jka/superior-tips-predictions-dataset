@@ -67,6 +67,10 @@ Every pick posted in the VIP channel, football and basketball, as the record on
 | `result` | Final score. |
 | `grade` | `WON`, `HALF_WON`, `VOID`, `HALF_LOST` or `LOST`. |
 
+A double, one bet on two matches, is one row. Its `pick` starts with `Double:`, `home` holds the first
+match and `away` the second, `result` gives both final scores in that order (`1-0 + 2-2`), and
+`country` and `league` are empty. `kickoff_utc` is the earlier kickoff.
+
 ### `data/before-kickoff/`
 
 From 2026-11-11, each day's Top picks and Daily Accumulator are also pushed here once they are
