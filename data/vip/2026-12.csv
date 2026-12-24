@@ -142,3 +142,9 @@ day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
 2026-12-16,football,2026-12-16T20:00:00Z,World,UEFA Champions League Women,Bayern Munich,Barcelona,Both teams to score,1.37,1,4-2,WON
 2026-12-16,football,2026-12-16T20:00:00Z,World,UEFA Champions League Women,Inter Milan,Arsenal,Inter Milan over 0.5 goals,1.495,1,1-6,WON
 2026-12-16,football,2026-12-16T20:00:00Z,World,UEFA Champions League Women,Lyon,Häcken,Häcken under 0.5 goals,1.438,1,2-0,WON
+2026-12-17,football,2026-12-17T16:00:00Z,Saudi-Arabia,Pro League,Al-Hilal,Abha,Al-Hilal under 4.5 goals,1.285,1,1-0,WON
+2026-12-17,football,2026-12-17T20:00:00Z,World,UEFA Europa Conference League,Ajax,Getafe,Ajax to win,1.47,1,1-2,LOST
+2026-12-17,football,2026-12-17T20:00:00Z,World,UEFA Europa Conference League,Braga,Egnatia,Braga -1 Asian handicap,1.307,1,4-2,WON
+2026-12-17,football,2026-12-17T20:00:00Z,World,UEFA Europa Conference League,CSKA Sofia,FC Thun,CSKA Sofia +0.5 Asian handicap,1.19,1,4-1,WON
+2026-12-17,football,2026-12-17T20:00:00Z,World,UEFA Europa Conference League,Midtjylland,Hajduk Split,Midtjylland to win,1.537,1,0-0,LOST
+2026-12-17,football,2026-12-17T20:00:00Z,World,UEFA Europa Conference League,Nordsjaelland,KuPS,Over 2.5 goals,1.251,1,5-1,WON

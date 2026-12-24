@@ -31,3 +31,4 @@ day,ticket_price,ticket_grade,leg,kickoff_utc,country,league,home,away,pick,pric
 2026-12-15,1.55,WON,2,2026-12-15T19:45:00Z,Scotland,League One,Cove Rangers,East Kilbride,Goals Over/Under: Over 1.5,1.2,82,1 - 2,WON
 2026-12-16,1.55,LOST,1,2026-12-16T18:00:00Z,Egypt,Premier League,AL Masry,Ghazl El Mehalla,Goals Over/Under: Under 3.5,1.2,82,2 - 2,LOST
 2026-12-16,1.55,LOST,2,2026-12-16T17:45:00Z,Netherlands,KNVB Beker,GVVV Veenendaal,Feyenoord,Goals Over/Under: Under 5.5,1.29,82,0 - 3,WON
+2026-12-17,1.2,WON,1,2026-12-17T10:00:00Z,Azerbaidjan,Birinci Dəstə,Zaqatala,Karvan,Match Winner: Away,1.2,82,1 - 4,WON
