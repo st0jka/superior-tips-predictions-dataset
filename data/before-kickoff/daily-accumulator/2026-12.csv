@@ -47,3 +47,7 @@ day,ticket_price,leg,kickoff_utc,country,league,home,away,pick,price,probability
 2026-12-23,1.5,2,2026-12-23T13:00:00Z,Malaysia,Super League,Terengganu,Kuching City,Total - Away: Under 2.5,1.25,79,2026-12-22T01:10:01Z
 2026-12-24,1.51,1,2026-12-24T17:00:00Z,Israel,State Cup,Hapoel Acre,Maccabi Ahi Nazareth,Total - Away: Under 2.5,1.21,83,2026-12-24T01:10:01Z
 2026-12-24,1.51,2,2026-12-24T20:00:00Z,Jamaica,Premier League,Dunbeholden,Arnett Gardens,Total - Away: Under 2.5,1.25,82,2026-12-24T01:10:01Z
+2026-12-25,1.67,1,2026-12-25T12:50:00Z,United-Arab-Emirates,Pro League,Al-Jazira,Al-Dhafra,Match Winner: Home,1.2,82,2026-12-25T01:10:01Z
+2026-12-25,1.67,2,2026-12-25T12:00:00Z,Israel,Liga Alef,Hapoel Bnei Musmus,Tzeirey Tamra,Goals Over/Under: Under 3.5,1.39,87,2026-12-25T01:10:01Z
+2026-12-26,1.56,1,2026-12-26T15:00:00Z,England,League One,Peterborough,Wycombe,Goals Over/Under: Under 4.5,1.25,84,2026-12-25T01:10:01Z
+2026-12-26,1.56,2,2026-12-26T15:00:00Z,Scotland,Premiership,ST Johnstone,Aberdeen,Goals Over/Under: Over 1.5,1.25,83,2026-12-25T01:10:01Z
