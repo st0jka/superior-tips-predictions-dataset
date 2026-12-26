@@ -122,3 +122,8 @@ day,rank,bet_of_the_day,kickoff_utc,country,league,home,away,pick,price,probabil
 2026-12-26,3,no,2026-12-26T12:30:00Z,England,Premier League,Aston Villa,Leeds,Home Goals: Under 2.5,1.22,80,2026-12-25T01:10:01Z
 2026-12-26,4,no,2026-12-26T15:00:00Z,England,Premier League,Tottenham,Bournemouth,Home Goals: Over 0.5,1.24,80,2026-12-25T01:10:01Z
 2026-12-26,5,no,2026-12-26T15:00:00Z,England,Premier League,Ipswich,Brentford,Double Chance: Draw/Away,1.24,80,2026-12-25T01:10:01Z
+2026-12-27,1,yes,2026-12-27T07:00:00Z,Australia,A-League,Melbourne City,Auckland,Home Goals: Under 2.5,1.2,88,2026-12-26T01:10:01Z
+2026-12-27,2,no,2026-12-27T18:15:00Z,Belgium,Jupiler Pro League,KV Mechelen,Zulte Waregem,Goals: Over 1.5,1.25,82,2026-12-26T01:10:01Z
+2026-12-27,3,no,2026-12-27T16:30:00Z,England,Premier League,Manchester United,Nottingham Forest,Home Goals: Over 0.5,1.21,81,2026-12-26T01:10:01Z
+2026-12-27,4,no,2026-12-27T04:10:00Z,Japan,Emperor’s Cup,Kashiwa Reysol,Gamba Osaka,Home Goals: Under 2.5,1.2,80,2026-12-26T01:10:01Z
+2026-12-27,5,no,2026-12-27T12:00:00Z,Indonesia,Liga 1,Persib Bandung,PSIM Yogyakarta,Home Goals: Under 2.5,1.6,79,2026-12-26T01:10:01Z

@@ -155,3 +155,10 @@ day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
 2026-12-18,football,2026-12-18T17:30:00Z,Italy,Serie A,Frosinone,Lazio,Both teams to score,1.39,1,2-6,WON
 2026-12-18,football,2026-12-18T19:30:00Z,Germany,Bundesliga 1,Bayern Munich,Werder Bremen,Both teams to score,1.46,1,2-0,LOST
 2026-12-18,football,2026-12-18T19:45:00Z,Belgium,Jupiler Pro League,Antwerp,OH Leuven,Under 4.5 goals,1.2,1,1-0,WON
+2026-12-19,basketball,2026-12-19T17:00:00Z,,ABA League,Siroki Brijeg,Igokea,"Siroki Brijeg to win, overtime included",1.476,1,87-89,LOST
+2026-12-19,football,2026-12-19T07:00:00Z,Japan,J1 League,Gamba Osaka,Machida Zelvia,Under 3 goals,1.495,1,1-0,WON
+2026-12-19,football,2026-12-19T13:00:00Z,Spain,La Liga,Sevilla,Racing Santander,Racing Santander Over 0.5 goals,1.446,1,4-0,LOST
+2026-12-19,football,2026-12-19T16:00:00Z,Turkey,Super Lig,Galatasaray,Alanyaspor,Galatasaray to win,1.211,1,1-1,LOST
+2026-12-19,football,2026-12-19T17:30:00Z,England,Premier League,Liverpool,Tottenham,Liverpool +0.5 Asian handicap,1.287,1,2-1,WON
+2026-12-19,football,2026-12-19T19:00:00Z,World,CAF Champions League,Renaissance Berkane,Simba,Renaissance Berkane to win,1.531,1,1-0,WON
+2026-12-19,tennis,2026-12-19T18:00:00Z,Bolivia,La Paz 2 Challenger,Juan Pablo Ficovich,Bruno Fernandez,Juan Pablo Ficovich to win,1.253,1,2-0,WON

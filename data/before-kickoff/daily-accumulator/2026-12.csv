@@ -51,3 +51,5 @@ day,ticket_price,leg,kickoff_utc,country,league,home,away,pick,price,probability
 2026-12-25,1.67,2,2026-12-25T12:00:00Z,Israel,Liga Alef,Hapoel Bnei Musmus,Tzeirey Tamra,Goals Over/Under: Under 3.5,1.39,87,2026-12-25T01:10:01Z
 2026-12-26,1.56,1,2026-12-26T15:00:00Z,England,League One,Peterborough,Wycombe,Goals Over/Under: Under 4.5,1.25,84,2026-12-25T01:10:01Z
 2026-12-26,1.56,2,2026-12-26T15:00:00Z,Scotland,Premiership,ST Johnstone,Aberdeen,Goals Over/Under: Over 1.5,1.25,83,2026-12-25T01:10:01Z
+2026-12-27,1.5,1,2026-12-27T07:00:00Z,Australia,A-League,Melbourne City,Auckland,Total - Home: Under 2.5,1.2,88,2026-12-26T01:10:01Z
+2026-12-27,1.5,2,2026-12-27T18:15:00Z,Belgium,Jupiler Pro League,KV Mechelen,Zulte Waregem,Goals Over/Under: Over 1.5,1.25,82,2026-12-26T01:10:01Z
