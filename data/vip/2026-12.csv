@@ -162,3 +162,12 @@ day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
 2026-12-19,football,2026-12-19T17:30:00Z,England,Premier League,Liverpool,Tottenham,Liverpool +0.5 Asian handicap,1.287,1,2-1,WON
 2026-12-19,football,2026-12-19T19:00:00Z,World,CAF Champions League,Renaissance Berkane,Simba,Renaissance Berkane to win,1.531,1,1-0,WON
 2026-12-19,tennis,2026-12-19T18:00:00Z,Bolivia,La Paz 2 Challenger,Juan Pablo Ficovich,Bruno Fernandez,Juan Pablo Ficovich to win,1.253,1,2-0,WON
+2026-12-20,football,2026-12-20T14:30:00Z,Germany,Bundesliga 1,SC Freiburg,VfB Stuttgart,VfB Stuttgart Over 0.5 goals,1.299,1,2-1,WON
+2026-12-20,football,2026-12-20T16:00:00Z,,,CR Khemis Zemamra vs Kawkab Marrakech,Beşiktaş vs Rizespor,Double: Under 3.5 goals + Beşiktaş over 1.5 goals,1.57,0.5,0-0 + 3-0,WON
+2026-12-20,football,2026-12-20T16:00:00Z,Turkey,Super Lig,Beşiktaş,Rizespor,Rizespor Over 0.5 goals,1.531,1,3-0,LOST
+2026-12-20,football,2026-12-20T17:30:00Z,Belgium,Jupiler Pro League,Union Saint-Gilloise,Club Brugge,Union Saint-Gilloise +0.5 Asian handicap,1.406,1,2-2,WON
+2026-12-20,football,2026-12-20T18:00:00Z,Morocco,Botola Pro,CR Khemis Zemamra,Kawkab Marrakech,Kawkab Marrakech +0.5 Asian handicap,1.414,1,0-0,WON
+2026-12-20,football,2026-12-20T18:15:00Z,Belgium,Jupiler Pro League,Westerlo,Gent,Both teams to score,1.56,1,3-2,WON
+2026-12-20,football,2026-12-20T19:00:00Z,Netherlands,Eredivisie,PSV,PEC Zwolle,PSV -1.5 Asian handicap,1.315,1,1-0,LOST
+2026-12-20,football,2026-12-20T19:45:00Z,Italy,Serie A,Atalanta,Napoli,Atalanta +1 Asian handicap,1.261,1,2-2,WON
+2026-12-20,football,2026-12-20T20:00:00Z,Spain,La Liga,Deportivo La Coruña,Real Madrid,Real Madrid to win,1.208,1,0-3,WON
