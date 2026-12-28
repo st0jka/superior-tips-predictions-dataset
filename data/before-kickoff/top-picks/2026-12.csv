@@ -127,3 +127,12 @@ day,rank,bet_of_the_day,kickoff_utc,country,league,home,away,pick,price,probabil
 2026-12-27,3,no,2026-12-27T16:30:00Z,England,Premier League,Manchester United,Nottingham Forest,Home Goals: Over 0.5,1.21,81,2026-12-26T01:10:01Z
 2026-12-27,4,no,2026-12-27T04:10:00Z,Japan,Emperor’s Cup,Kashiwa Reysol,Gamba Osaka,Home Goals: Under 2.5,1.2,80,2026-12-26T01:10:01Z
 2026-12-27,5,no,2026-12-27T12:00:00Z,Indonesia,Liga 1,Persib Bandung,PSIM Yogyakarta,Home Goals: Under 2.5,1.6,79,2026-12-26T01:10:01Z
+2026-12-28,1,yes,2026-12-28T18:00:00Z,Portugal,Primeira Liga,Maritimo,SC Braga,Corners: Over 6.5,1.3,80,2026-12-28T01:10:01Z
+2026-12-28,2,no,2026-12-28T18:00:00Z,Egypt,Premier League,Olympic El Qanah,Petrojet,Goals: Under 3.5,1.22,80,2026-12-28T01:10:01Z
+2026-12-28,3,no,2026-12-28T12:00:00Z,Indonesia,Liga 1,Pusamania Borneo,Persepam Madura Utd,Home Goals: Under 2.5,1.35,77,2026-12-28T01:10:01Z
+2026-12-28,4,no,2026-12-28T15:00:00Z,Egypt,Premier League,El Mokawloon,Abu Qair Semad,Goals: Under 2.5,1.45,65,2026-12-28T01:10:01Z
+2026-12-29,1,yes,2026-12-29T20:45:00Z,Portugal,Primeira Liga,Benfica,Sporting CP,Goals: Over 1.5,1.23,87,2026-12-28T01:10:01Z
+2026-12-29,2,no,2026-12-29T19:30:00Z,England,Premier League,Tottenham,Brighton,Home Goals: Under 2.5,1.2,84,2026-12-28T01:10:01Z
+2026-12-29,3,no,2026-12-29T20:15:00Z,England,Premier League,Everton,Manchester City,Double Chance: Draw/Away,1.22,82,2026-12-28T01:10:01Z
+2026-12-29,4,no,2026-12-29T15:00:00Z,Egypt,Premier League,Wadi Degla,Asyut Petroleum,Goals: Under 3.5,1.25,79,2026-12-28T01:10:01Z
+2026-12-29,5,no,2026-12-29T08:45:00Z,Australia,A-League,Melbourne Victory,Wellington Phoenix,Asian Handicap: Away +1.5,1.25,78,2026-12-28T01:10:01Z

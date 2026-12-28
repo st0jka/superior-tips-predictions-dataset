@@ -171,3 +171,11 @@ day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
 2026-12-20,football,2026-12-20T19:00:00Z,Netherlands,Eredivisie,PSV,PEC Zwolle,PSV -1.5 Asian handicap,1.315,1,1-0,LOST
 2026-12-20,football,2026-12-20T19:45:00Z,Italy,Serie A,Atalanta,Napoli,Atalanta +1 Asian handicap,1.261,1,2-2,WON
 2026-12-20,football,2026-12-20T20:00:00Z,Spain,La Liga,Deportivo La Coruña,Real Madrid,Real Madrid to win,1.208,1,0-3,WON
+2026-12-21,basketball,2026-12-21T11:35:00Z,,CBA,Sichuan Blue Whales,Guangdong,"Under 173.5 points, overtime included",1.645,1,70-86,WON
+2026-12-21,basketball,2026-12-21T22:30:00Z,,NBB,Paulistano,Minas,"Minas to win, overtime included",1.29,1,60-80,WON
+2026-12-21,basketball,2026-12-22T03:00:00Z,,NBA,Los Angeles Lakers,Indiana Pacers,"Lakers to win, overtime included",1.264,1,109-108,WON
+2026-12-21,football,2026-12-21T14:00:00Z,Azerbaidjan,Azerbaijan Premier League,Safa Baku,Qarabag,Under 3.5 goals,1.49,1,2-2,LOST
+2026-12-21,football,2026-12-21T18:00:00Z,Romania,Liga I,Universitatea Craiova,Oțelul,Universitatea Craiova -0.5 Asian handicap,1.265,1,6-0,WON
+2026-12-21,football,2026-12-21T20:00:00Z,England,Premier League,Chelsea,Aston Villa,Chelsea Under 2.5 goals,1.336,1,0-2,WON
+2026-12-21,football,2026-12-21T20:00:00Z,Spain,La Liga,Athletic Club,Real Betis,Athletic Club 0 Asian handicap,1.448,1,2-1,WON
+2026-12-21,football,2026-12-21T20:45:00Z,Portugal,Primeira Liga,Famalicão,Porto,Porto -0.5 Asian handicap,1.408,1,3-4,WON
