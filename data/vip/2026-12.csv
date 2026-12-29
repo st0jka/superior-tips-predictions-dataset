@@ -179,3 +179,17 @@ day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
 2026-12-21,football,2026-12-21T20:00:00Z,England,Premier League,Chelsea,Aston Villa,Chelsea Under 2.5 goals,1.336,1,0-2,WON
 2026-12-21,football,2026-12-21T20:00:00Z,Spain,La Liga,Athletic Club,Real Betis,Athletic Club 0 Asian handicap,1.448,1,2-1,WON
 2026-12-21,football,2026-12-21T20:45:00Z,Portugal,Primeira Liga,Famalicão,Porto,Porto -0.5 Asian handicap,1.408,1,3-4,WON
+2026-12-22,basketball,2026-12-22T19:00:00Z,,EuroLeague,Bayern Munich,Olympiacos,"Olympiacos to win, overtime included",1.338,1,71-94,WON
+2026-12-22,basketball,2026-12-22T19:30:00Z,,EuroLeague,Virtus Bologna,Real Madrid,"Virtus Bologna +7 points, overtime included",1.657,1,113-105,WON
+2026-12-22,basketball,2026-12-23T00:00:00Z,,Liga A,Peñarol,Argentino de Junín,"Over 152 points, overtime included",1.68,1,85-76,WON
+2026-12-22,basketball,2026-12-23T01:00:00Z,,NBA,Oklahoma City Thunder,Detroit Pistons,"Oklahoma City Over 106.5 points, overtime included",1.709,1,117-127,WON
+2026-12-22,basketball,2026-12-23T03:30:00Z,,NBA,Golden State Warriors,Dallas Mavericks,"Dallas +3.5 points, overtime included",1.45,1,118-128,WON
+2026-12-22,football,2026-12-22T14:00:00Z,India,Indian Super League,Goa,Mohun Bagan,Goa +1.5 Asian handicap,1.378,1,2-1,WON
+2026-12-22,football,2026-12-22T15:00:00Z,,,Abu Qair Semad vs Wadi Degla,National Bank of Egypt vs Olympic El Qanah,Double: Under 3.5 goals + Under 3.5 goals,1.49,0.5,0-0 + 2-2,LOST
+2026-12-22,football,2026-12-22T15:00:00Z,Egypt,Premier League,Abu Qair Semad,Wadi Degla,Under 3.5 goals,1.183,1,0-0,WON
+2026-12-22,football,2026-12-22T18:00:00Z,Egypt,Premier League,National Bank of Egypt,Olympic El Qanah,Under 3.5 goals,1.27,1,2-2,LOST
+2026-12-22,football,2026-12-22T18:45:00Z,Portugal,Primeira Liga,Braga,Académico de Viseu,Over 2.25 goals,1.552,1,3-2,WON
+2026-12-22,football,2026-12-22T19:00:00Z,England,EFL Trophy,Wycombe,Arsenal U21,Both teams to score,1.42,1,3-1,WON
+2026-12-22,football,2026-12-22T20:00:00Z,Italy,Super Cup,Inter,Lazio,Lazio Over 0.5 goals,1.288,1,1-2,WON
+2026-12-22,football,2026-12-22T20:45:00Z,Portugal,Primeira Liga,Sporting CP,Estoril,Sporting to win,1.191,1,3-1,WON
+2026-12-22,football,2026-12-23T02:00:00Z,Mexico,Liga MX Femenil,América W,Monterrey W,Monterrey Over 0.5 goals,1.406,1,3-3,WON

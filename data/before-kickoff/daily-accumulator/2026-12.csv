@@ -57,3 +57,5 @@ day,ticket_price,leg,kickoff_utc,country,league,home,away,pick,price,probability
 2026-12-28,1.68,2,2026-12-28T18:00:00Z,Portugal,Primeira Liga,Maritimo,SC Braga,Corners Over Under: Over 6.5,1.3,80,2026-12-28T01:10:01Z
 2026-12-29,1.5,1,2026-12-29T19:45:00Z,Northern-Ireland,Premiership,Ballymena United,Bangor,Total - Home: Under 2.5,1.23,87,2026-12-28T01:10:01Z
 2026-12-29,1.5,2,2026-12-29T19:45:00Z,Northern-Ireland,Premiership,Limavady United,Crusaders FC,Goals Over/Under: Under 4.5,1.22,85,2026-12-28T01:10:01Z
+2026-12-30,1.65,1,2026-12-30T19:45:00Z,Scotland,Premiership,Hibernian,ST Mirren,Total - Home: Under 2.5,1.39,81,2026-12-29T01:10:01Z
+2026-12-30,1.65,2,2026-12-30T18:00:00Z,Portugal,Liga Portugal 2,Benfica B,Sporting CP B,Total - Home: Over 0.5,1.19,80,2026-12-29T01:10:01Z
