@@ -208,3 +208,8 @@ day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
 2026-12-23,football,2026-12-23T15:00:00Z,Egypt,Premier League,Al Masry,El Gouna,Under 3.5 goals,1.22,1,5-2,LOST
 2026-12-23,football,2026-12-23T18:00:00Z,Greece,Super League 1,Olympiakos,AEK Athens,Under 3.5 goals,1.392,1,1-1,WON
 2026-12-23,football,2026-12-23T18:00:00Z,Morocco,Botola Pro,Maghreb Fès,Moghreb Tetouan,Under 3.5 goals,1.29,1,1-0,WON
+2026-12-24,football,2026-12-24T12:00:00Z,,,Keçiörengücü vs Kocaelispor,Trabzonspor vs Sebat Gençlikspor,Double: Under 4.5 goals + Trabzonspor to win,1.45,0.5,2-4 + 4-1,LOST
+2026-12-24,football,2026-12-24T16:45:00Z,Kuwait,Emir Cup,Al Kuwait,Al Fahaheel,Al Kuwait to win (90 minutes),1.538,1,2-0,WON
+2026-12-24,football,2026-12-24T18:00:00Z,Egypt,Premier League,Ceramica Cleopatra,Al Ahly,Under 3.5 goals,1.285,1,2-2,LOST
+2026-12-24,football,2026-12-24T20:00:00Z,Jamaica,Premier League,Racing United,Mount Pleasant Academy,Under 3.5 goals,1.401,1,0-3,WON
+2026-12-24,football,2026-12-24T20:00:00Z,Jamaica,Premier League,Tru-Juice,Montego Bay United,Under 3.5 goals,1.429,1,1-2,WON
