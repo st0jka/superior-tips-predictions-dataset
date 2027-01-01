@@ -213,3 +213,16 @@ day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
 2026-12-24,football,2026-12-24T18:00:00Z,Egypt,Premier League,Ceramica Cleopatra,Al Ahly,Under 3.5 goals,1.285,1,2-2,LOST
 2026-12-24,football,2026-12-24T20:00:00Z,Jamaica,Premier League,Racing United,Mount Pleasant Academy,Under 3.5 goals,1.401,1,0-3,WON
 2026-12-24,football,2026-12-24T20:00:00Z,Jamaica,Premier League,Tru-Juice,Montego Bay United,Under 3.5 goals,1.429,1,1-2,WON
+2026-12-25,basketball,2026-12-25T08:30:00Z,,NBL,Sydney Kings,Illawarra Hawks,"Sydney Kings to win, overtime included",1.334,1,97-98,LOST
+2026-12-25,basketball,2026-12-25T10:05:00Z,,B League,Utsunomiya Brex,Kobe,"Under 160 points, overtime included",1.746,1,84-80,LOST
+2026-12-25,basketball,2026-12-25T11:35:00Z,,CBA,Nanjing Tongxi,Zhejiang Golden Bulls,"Zhejiang Golden Bulls -6, overtime included",1.578,1,66-83,WON
+2026-12-25,basketball,2026-12-25T16:00:00Z,,Super Ligi,Bahcesehir Koleji,Trabzonspor,"Over 168.5 points, overtime included",1.555,1,101-79,WON
+2026-12-25,basketball,2026-12-25T17:00:00Z,,NBA,New York Knicks,San Antonio Spurs,"San Antonio Spurs to win, overtime included",1.57,1,91-93,WON
+2026-12-25,basketball,2026-12-25T19:30:00Z,,NBA,Boston Celtics,Miami Heat,"Miami Heat +10.5, overtime included",1.529,1,131-85,LOST
+2026-12-25,basketball,2026-12-25T22:00:00Z,,NBA,Los Angeles Lakers,Philadelphia 76ers,"Philadelphia 76ers Under 111.5 points, overtime included",1.598,1,104-126,LOST
+2026-12-25,basketball,2026-12-26T01:00:00Z,,NBA,Minnesota Timberwolves,Oklahoma City Thunder,"Oklahoma City Thunder +10.5, overtime included",1.372,1,107-114,WON
+2026-12-25,football,2026-12-25T12:50:00Z,,,Port City vs Swedru All Blacks,Al-Jazira vs Al-Dhafra,Double: Both teams to score: No + Al-Jazira to win,1.81,0.5,1-0 + 2-0,WON
+2026-12-25,football,2026-12-25T13:00:00Z,Tunisia,Ligue 1,Stade Tunisien,Jeunesse Sportive Omrane,Under 2.5 goals,1.518,1,1-0,WON
+2026-12-25,football,2026-12-25T13:30:00Z,Iraq,Iraqi League,Al Zawra'a,Al-Karma,Al Zawra'a +0.5 Asian handicap,1.28,1,0-0,WON
+2026-12-25,football,2026-12-25T14:00:00Z,Jordan,League,Al Ramtha,Al Wihdat,Al Wihdat Under 1.5 goals,1.438,1,2-2,LOST
+2026-12-25,football,2026-12-25T15:00:00Z,Ghana,Premier League,Port City,Swedru All Blacks,Under 2.5 goals,1.343,1,1-0,WON

@@ -1,3 +1,5 @@
 day,ticket_price,leg,kickoff_utc,country,league,home,away,pick,price,probability,recorded_utc
 2027-01-01,1.6,1,2027-01-01T15:00:00Z,England,League Two,Grimsby,Tranmere Rovers,Total - Home: Under 2.5,1.28,83,2026-12-31T01:10:01Z
 2027-01-01,1.6,2,2027-01-01T20:00:00Z,England,Premier League,Leeds,Everton,Total - Home: Under 2.5,1.25,82,2026-12-31T01:10:01Z
+2027-01-02,1.54,1,2027-01-02T15:00:00Z,England,League Two,Northampton,Bristol Rovers,Goals Over/Under: Under 3.5,1.29,84,2027-01-01T01:10:01Z
+2027-01-02,1.54,2,2027-01-02T15:15:00Z,Spain,Segunda Division,Girona,Sabadell,Total - Home: Under 2.5,1.19,86,2027-01-01T01:10:01Z
