@@ -226,3 +226,18 @@ day,sport,kickoff_utc,country,league,home,away,pick,price,stake_pct,result,grade
 2026-12-25,football,2026-12-25T13:30:00Z,Iraq,Iraqi League,Al Zawra'a,Al-Karma,Al Zawra'a +0.5 Asian handicap,1.28,1,0-0,WON
 2026-12-25,football,2026-12-25T14:00:00Z,Jordan,League,Al Ramtha,Al Wihdat,Al Wihdat Under 1.5 goals,1.438,1,2-2,LOST
 2026-12-25,football,2026-12-25T15:00:00Z,Ghana,Premier League,Port City,Swedru All Blacks,Under 2.5 goals,1.343,1,1-0,WON
+2026-12-26,basketball,2026-12-26T17:30:00Z,,ABA League,Buducnost VOLI,FMP Beograd,Under 179.5 points,1.29,1,94-73,WON
+2026-12-26,basketball,2026-12-26T19:30:00Z,,Lega A,Verona,Venezia,Verona +9.5 points,1.41,1,90-79,WON
+2026-12-26,football,2026-12-26T12:30:00Z,Belgium,Jupiler Pro League,Club Brugge,Charleroi,Club Brugge Over 1.5 goals,1.292,1,2-2,WON
+2026-12-26,football,2026-12-26T12:30:00Z,England,Premier League,Aston Villa,Leeds,Aston Villa Under 2.5 goals,1.219,1,2-0,WON
+2026-12-26,football,2026-12-26T15:00:00Z,,,ST Johnstone vs Aberdeen,Standard Liege vs Union St. Gilloise,Double: Over 1.5 goals + Under 4.5 goals,1.44,0.5,2-3 + 0-3,WON
+2026-12-26,football,2026-12-26T15:00:00Z,England,League One,Leicester,AFC Wimbledon,Under 4.5 goals,1.313,1,4-1,LOST
+2026-12-26,football,2026-12-26T15:00:00Z,England,Premier League,Everton,Sunderland,Everton +0.5 Asian handicap,1.226,1,0-2,LOST
+2026-12-26,football,2026-12-26T15:00:00Z,England,Premier League,Fulham,Brighton,Fulham Under 1.5 goals,1.298,1,0-4,WON
+2026-12-26,football,2026-12-26T15:00:00Z,England,Premier League,Ipswich,Brentford,Brentford 0 Asian handicap,1.325,1,0-0,VOID
+2026-12-26,football,2026-12-26T15:00:00Z,England,Premier League,Tottenham,Bournemouth,Tottenham Over 0.5 goals,1.209,1,1-0,WON
+2026-12-26,football,2026-12-26T15:00:00Z,Northern-Ireland,Premiership,Glentoran,Linfield,Under 3.5 goals,1.256,1,1-1,WON
+2026-12-26,football,2026-12-26T15:00:00Z,Scotland,Premiership,Celtic,Motherwell,Celtic to win,1.196,1,1-1,LOST
+2026-12-26,football,2026-12-26T15:00:00Z,Scotland,Premiership,St Johnstone,Aberdeen,Over 1.5 goals,1.229,1,2-3,WON
+2026-12-26,football,2026-12-26T17:30:00Z,England,Premier League,Hull City,Liverpool,Under 4.5 goals,1.245,1,1-1,WON
+2026-12-26,football,2026-12-26T17:45:00Z,Scotland,Premiership,Kilmarnock,Rangers,Rangers to win,1.337,1,1-4,WON

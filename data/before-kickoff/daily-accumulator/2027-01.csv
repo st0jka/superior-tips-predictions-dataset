@@ -3,3 +3,5 @@ day,ticket_price,leg,kickoff_utc,country,league,home,away,pick,price,probability
 2027-01-01,1.6,2,2027-01-01T20:00:00Z,England,Premier League,Leeds,Everton,Total - Home: Under 2.5,1.25,82,2026-12-31T01:10:01Z
 2027-01-02,1.54,1,2027-01-02T15:00:00Z,England,League Two,Northampton,Bristol Rovers,Goals Over/Under: Under 3.5,1.29,84,2027-01-01T01:10:01Z
 2027-01-02,1.54,2,2027-01-02T15:15:00Z,Spain,Segunda Division,Girona,Sabadell,Total - Home: Under 2.5,1.19,86,2027-01-01T01:10:01Z
+2027-01-03,1.54,1,2027-01-03T17:30:00Z,Spain,La Liga,Malaga,Elche,Total - Home: Under 2.5,1.2,85,2027-01-02T01:10:02Z
+2027-01-03,1.54,2,2027-01-03T19:45:00Z,Italy,Serie A,Bologna,Juventus,Total - Away: Over 0.5,1.28,80,2027-01-02T01:10:02Z
